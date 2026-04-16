@@ -123,3 +123,4 @@ lcd.setCursor(0, 0); lcd.print("Scan Card...");
  Hostel Entry Monitoring
 8. Learning Outcomes
 1. Hardware Interfacing — Learned to connect RFID module, LCD, and output devices with Arduino. 2. Embedded Programming — Gained experience in Arduino coding and logic building. 3. RFID Technology — Understood UID-based authentication system. 4. IoT Concepts — Learned basics of automation and smart systems. 5. System Design — Developed a real-world attendance system.
+<img width="437" height="732" alt="Screenshot 2026-04-16 205017" src="https://github.com/user-attachments/assets/2be4059a-2f39-48fc-8f25-5158e7909c58" />
